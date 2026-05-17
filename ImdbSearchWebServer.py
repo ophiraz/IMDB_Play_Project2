@@ -4,7 +4,7 @@ import requests
 page_bg = """
 <style>
 [data-testid="stAppViewContainer"] {
-    background-color: #BD4B4B;
+    background-color: #8F3B8F;
 }
 </style>
 """
